@@ -18,6 +18,6 @@ tags:
 
 - **Traffic State Reconstruction with Assimilation-Guided Dual Graph Attention Networks**<br>
   MyeongHyeon Lee, Kimun Park, Park Minseok, Yunseon Lee, Chanyeong Yoon, Yeong Geol Kim, Moon Gi Seok<br>
-  *Accepted, to appear in Findings of AAMAS 2027.*
+  *Accepted, to appear in AAMAS 2027.*
 
 [AAMAS 2027 학회 안내](https://warwick.ac.uk/fac/sci/dcs/aamas2027/)
