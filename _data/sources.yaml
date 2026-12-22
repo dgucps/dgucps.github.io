@@ -1,3 +1,17 @@
+- title: Traffic State Reconstruction with Assimilation-Guided Dual Graph Attention Networks
+  authors:
+  - MyeongHyeon Lee
+  - Kimun Park
+  - Park Minseok
+  - Yunseon Lee
+  - Chanyeong Yoon
+  - Yeong Geol Kim
+  - Moon Gi Seok
+  publisher: Findings of the 26th International Conference on Autonomous Agents and Multiagent Systems (AAMAS 2027)
+  date: '2027-05-03'
+  description: '**Accepted, to appear.**'
+  image: images/Publications/2027/aamas-2027-logo.webp
+
 - title: Condition-Guided Adapter Synthesis and Execution for Reconfigurable Edge
     Accelerators
   authors:
