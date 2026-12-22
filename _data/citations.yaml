@@ -10,11 +10,9 @@
   - Chanyeong Yoon
   - Yeong Geol Kim
   - Moon Gi Seok
-  publisher: International Conference on Autonomous Agents and Multiagent Systems
-    (AAMAS 2027)
+  publisher: AAMAS 2027 (Findings)
   date: '2027-05-03'
-  description: "**Accepted, to appear.** (BK 21 \uBC0F \uC815\uBCF4\uACFC\uD559\uD68C\
-    \ \uC6B0\uC218\uD559\uC220\uB300\uD68C)"
+  description: '**Accepted, to appear.**'
   image: images/Publications/2027/aamas-2027-logo.webp
   plugin: sources.py
   file: sources.yaml
@@ -30,8 +28,7 @@
   - Moon Gi Seok
   publisher: Design, Automation and Test in Europe (DATE 2027)
   date: '2027-03-22'
-  description: "**Accepted, to appear.** (BK 21 \uBC0F \uC815\uBCF4\uACFC\uD559\uD68C\
-    \ \uC6B0\uC218\uD559\uC220\uB300\uD68C)"
+  description: '**Accepted, to appear.**'
   image: images/Publications/2027/date-2027-logo.png
   plugin: sources.py
   file: sources.yaml
@@ -46,8 +43,7 @@
   - Moon Gi Seok
   publisher: Design, Automation and Test in Europe (DATE 2027)
   date: '2027-03-22'
-  description: "**Accepted, to appear.** (BK 21 \uBC0F \uC815\uBCF4\uACFC\uD559\uD68C\
-    \ \uC6B0\uC218\uD559\uC220\uB300\uD68C)"
+  description: '**Accepted, to appear.**'
   image: images/Publications/2027/date-2027-logo.png
   plugin: sources.py
   file: sources.yaml

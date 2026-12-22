@@ -61,7 +61,12 @@
 
       <div class="citation-details">
         <span class="citation-publisher">
-          {{- citation.publisher | default: "[no publisher info]" -}}
+          {%- assign publisher_name = citation.publisher | default: "[no publisher info]" -%}
+          {%- if publisher_name contains "Transactions" or publisher_name contains "DATE 2027" or publisher_name contains "AAMAS 2027" -%}
+            <strong>{{- publisher_name -}}</strong>
+          {%- else -%}
+            {{- publisher_name -}}
+          {%- endif -%}
         </span>
         &nbsp;·&nbsp;
         <span class="citation-date">

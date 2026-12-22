@@ -1,5 +1,5 @@
 ---
-title: AAMAS 2027 1편 채택
+title: AAMAS 2027 (Findings) 1편 채택
 author: Moon Gi Seok
 date: 2026-12-22 09:00:00 +0900
 last_modified_at: 2026-12-22 22:57:00 +0900
@@ -10,7 +10,7 @@ tags:
   - Paper Acceptance
 ---
 
-**AAMAS 2027 (BK 21 및 정보과학회 우수학술대회)**에서 우리 연구실의 **논문 1편이 Findings에 채택**되었습니다.
+**AAMAS 2027 (Findings)**에 우리 연구실의 **논문 1편이 채택**되었습니다.
 
 연구와 논문 준비에 힘쓴 학생들과 공동연구자 여러분께 축하와 감사를 전합니다.
 
@@ -18,6 +18,6 @@ tags:
 
 - **Traffic State Reconstruction with Assimilation-Guided Dual Graph Attention Networks**<br>
   MyeongHyeon Lee, Kimun Park, Park Minseok, Yunseon Lee, Chanyeong Yoon, Yeong Geol Kim, Moon Gi Seok<br>
-  *Accepted, to appear in AAMAS 2027.*
+  *Accepted, to appear in AAMAS 2027 (Findings).*
 
 [AAMAS 2027 학회 안내](https://warwick.ac.uk/fac/sci/dcs/aamas2027/)
