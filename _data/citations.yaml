@@ -11,7 +11,7 @@
   - Moon Gi Seok
   publisher: Findings of the 26th International Conference on Autonomous Agents and Multiagent Systems (AAMAS 2027)
   date: '2027-05-03'
-  description: '**Accepted, to appear.**'
+  description: '**Accepted, to appear.** AAMAS 2027 (BK 21 및 정보과학회 우수학술대회)'
   image: images/Publications/2027/aamas-2027-logo.webp
   plugin: sources.py
   file: sources.yaml
