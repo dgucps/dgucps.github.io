@@ -1,5 +1,5 @@
 ---
-title: AAMAS 2027 (BK & 정보과학회 우수학회) 1편 채택
+title: AAMAS 2027 1편 채택
 author: Moon Gi Seok
 date: 2026-12-22 09:00:00 +0900
 last_modified_at: 2026-12-22 22:57:00 +0900
